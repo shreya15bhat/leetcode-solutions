@@ -11,6 +11,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0169-majority-element](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0704-binary-search) |
@@ -22,6 +23,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0169-majority-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -32,4 +34,20 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0344-reverse-string) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
