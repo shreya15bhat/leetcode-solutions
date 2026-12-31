@@ -1,0 +1,13 @@
+class Solution {
+    public List<Integer> getRow(int rowIndex) {
+        List<Integer>ans= new ArrayList<>();
+        ans.add(1);
+        long res=1;
+        System.out.print(ans +"\t");
+        for(int i=1;i<=rowIndex;i++){
+            res=res*(rowIndex-i+1)/i;
+            ans.add((int)res);
+        }
+        return ans;
+    }
+}
