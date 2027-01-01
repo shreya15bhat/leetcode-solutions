@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0189-rotate-array) |
 | [2235-add-two-integers](https://github.com/shreya15bhat/leetcode-solutions/tree/master/2235-add-two-integers) |
 ## Array
@@ -11,6 +12,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0118-pascals-triangle) |
@@ -71,6 +73,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0054-spiral-matrix) |
 ## Dynamic Programming
 |  |
