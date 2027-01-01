@@ -15,6 +15,7 @@
 | [0054-spiral-matrix](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
+| [0152-maximum-product-subarray](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0229-majority-element-ii) |
@@ -77,4 +78,5 @@
 | [0053-maximum-subarray](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
+| [0152-maximum-product-subarray](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
