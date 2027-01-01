@@ -16,6 +16,7 @@
 | [0119-pascals-triangle-ii](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0189-rotate-array) |
+| [0229-majority-element-ii](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0485-max-consecutive-ones](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0704-binary-search) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shreya15bhat/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -28,6 +29,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0229-majority-element-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -47,14 +49,17 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0229-majority-element-ii) |
 ## Simulation
 |  |
 | ------- |
