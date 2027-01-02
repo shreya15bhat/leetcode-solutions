@@ -15,6 +15,7 @@
 | [0048-rotate-image](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0054-spiral-matrix) |
+| [0075-sort-colors](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
@@ -38,6 +39,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0344-reverse-string) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shreya15bhat/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -53,6 +55,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0229-majority-element-ii) |
 ## Counting
@@ -82,4 +85,12 @@
 | [0118-pascals-triangle](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/shreya15bhat/leetcode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
